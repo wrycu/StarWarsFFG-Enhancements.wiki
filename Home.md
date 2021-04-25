@@ -3,7 +3,7 @@ Star Wars FFG Enhancements is intended to bring quality of life enhancements to 
 Overview
 # Intro Creator
 # Bounty & Datapad creator
-* Automatic attack animations
-* Automatic combat renamer
-* Combat result spending tips
-* Add status to tokens with the `Adversary` token
+# Automatic attack animations
+# Automatic combat re-namer
+# Combat result spending tips
+# Add status to tokens with the `Adversary` token
