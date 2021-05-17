@@ -16,6 +16,28 @@ To create (or launch) a crawl:
 ![](https://i.imgur.com/ywP4Woz.png)
 
 # Shop Generator
+We've included a shop generator heavily inspired by https://www.swrpg-shop.com/ with the aim to integrate it into the Foundry environment.  The shop uses shopping rules found in the Core Rule Book to determine the inventory - that is, items are rolled for by a PC and the difficulty / type of check used is configured based on rarity and legality of items.  
+
+The shop generator has these features:
+* GMs can populate inventory with randomly selected items from the world
+* GMs can drag-and-drop specific items into the inventory
+* GMs can customize the shop configuration, e.g. a weapons shop in the outer rim or a general shop in the core
+* It auto-calculates prices of items based on options selected
+* Players can peruse the shop on their own
+* Players can purchase items, which generates a chat message and automatically moves the item out of the shop's inventory and into theirs
+
+To create a shop:
+1. Create an actor of type `Character`
+1. Select `Sheet` (NOT sheet options)
+1. Swap "This Sheet" to `ffg-sw-enhanced-vendor` (make sure not to update "default sheet" or you're in for a bad time)
+1. Save the sheet
+1. Click the refresh button next to "Store Inventory" and select your options
+    * Note that the "Player Character" selected will be used to roll for candidate items for the shop
+
+![](https://i.imgur.com/82nZPWI.png)
+
+![](https://i.imgur.com/rClHP5S.png)
+
 # Bounty & Datapad creator
 # Automatic attack animations
 # Automatic combat re-namer
