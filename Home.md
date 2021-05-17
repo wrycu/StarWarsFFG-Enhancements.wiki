@@ -55,6 +55,34 @@ Bounty:
 ![](https://i.imgur.com/0xgHE9I.png)
 
 # Automatic attack animations
+Automatic animations and sounds can be played when an attack roll is detected. This requires the attacker have their own token selected and their target targeted (players can double right click to target).  The sounds and animations are configurable per skill via the settings, and a warning is flashed if the conditions are not met.
+
+This feature can be turned off via the settings.
+
 # Automatic combat re-namer
+This feature replaces the Macro written by @wrycu in the wiki with module-level support.  Whenever a token is added to combat, they are automatically renamed to `PC` or `NPC` (which is determined by the token Disposition being friendly or hostile).
+
+This feature can be turned off via the settings.
+
 # Combat result spending tips
+New players may not be sure how to spend things such as advantage or threat.  This feature provides a button which provides spending tips based on the results of the roll.  Note that only the GM may click the button, despite it being visible to everyone.
+
+This feature can be turned off via the settings.
+
+![](https://i.imgur.com/etanCne.png)
+
+![](https://i.imgur.com/jdr4nL0.png)
+
 # Add status to tokens with the `Adversary` token
+Some GMs find it difficult to track which actors have `Adversary`.  This feature automatically sets a token status if the `Adversary` talent is present.
+
+This feature can be turned off via the settings.
+
+![](https://i.imgur.com/CLI7Ap7.png)
+
+# Strain combat reminder
+Sends to the chat the strain PCs had when they entered combat. Used for a house rule by @wrycu wherein PCs can't recover more strain than they began a combat with.
+
+This feature can be turned off via the settings and defaults to off.
+
+![](https://i.imgur.com/iFganQn.png)
