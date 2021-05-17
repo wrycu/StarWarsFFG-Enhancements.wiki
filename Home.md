@@ -2,6 +2,7 @@ Star Wars FFG Enhancements is intended to bring quality of life enhancements to 
 
 Overview
 # Intro Creator
+# Shop Generator
 # Bounty & Datapad creator
 # Automatic attack animations
 # Automatic combat re-namer
