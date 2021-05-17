@@ -39,6 +39,21 @@ To create a shop:
 ![](https://i.imgur.com/rClHP5S.png)
 
 # Bounty & Datapad creator
+The module also supports easily-created Bounty and Datapad journal entries which you can edit the text of - styling is automatically applied after-the-fact.
+
+1. select the Enhancements tab from within any scene ![](https://i.imgur.com/xX0cESl.png)
+1. Select the Datapad and Bounty creator ![](https://i.imgur.com/99699Uc.png)
+1. Select `Datapad` or `Bounty`
+1. Click "Create"
+
+Datapad:
+
+![](https://i.imgur.com/UCLNAUR.png)
+
+Bounty:
+
+![](https://i.imgur.com/0xgHE9I.png)
+
 # Automatic attack animations
 # Automatic combat re-namer
 # Combat result spending tips
