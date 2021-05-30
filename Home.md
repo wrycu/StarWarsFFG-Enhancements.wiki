@@ -64,7 +64,7 @@ This feature replaces the Macro written by @wrycu in the wiki with module-level 
 
 This feature can be turned off via the settings.
 
-# Combat result spending tips
+# Dice spending tips
 New players may not be sure how to spend things such as advantage or threat.  This feature provides a button which provides spending tips based on the results of the roll.  Note that only the GM may click the button, despite it being visible to everyone.
 
 This feature can be turned off via the settings.
@@ -72,6 +72,51 @@ This feature can be turned off via the settings.
 ![](https://i.imgur.com/etanCne.png)
 
 ![](https://i.imgur.com/jdr4nL0.png)
+
+You may specify custom content for the dice result spending tips by populating a Journal with the name specified in the settings with JSON representing the tips to provide.  The Journal contents **should be on a single line** and should follow this format:
+```json
+{
+    "cool": {
+        "su": [
+            {
+                "text": "this is the text that will be sent if the check has at least 1 uncancelled success",
+                "required": 1
+            }
+        ],
+        "fa": [
+            {
+                "text": "this is the text that will be sent if the check has at least 1 uncancelled failure",
+                "required": 1
+            }
+        ],
+        "ad": [
+            {
+                "text": "this is the text that will be sent if the check has at least 2 uncancelled advantage",
+                "required": 2
+            }
+        ],
+        "th": [
+            {
+                "text": "this is the text that will be sent if the check has at least 3 uncancelled threat",
+                "required": 3
+            }
+        ],
+        "tr": [
+            {
+                "text": "this is the text that will be sent if the check has at least 1 triumph",
+                "required": 1
+            }
+        ],
+        "de": [
+            {
+                "text": "this is the text that will be sent if the check has at least 1 despair",
+                "required": 1
+            }
+        ],
+    },
+    "astrogation": {}
+}
+```
 
 # Add status to tokens with the `Adversary` token
 Some GMs find it difficult to track which actors have `Adversary`.  This feature automatically sets a token status if the `Adversary` talent is present.
