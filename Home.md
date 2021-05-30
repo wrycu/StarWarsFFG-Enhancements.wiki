@@ -73,7 +73,7 @@ This feature can be turned off via the settings.
 
 ![](https://i.imgur.com/jdr4nL0.png)
 
-You may specify custom content for the dice result spending tips by populating a Journal with the name specified in the settings with JSON representing the tips to provide.  The Journal contents **should be on a single line** and should follow this format:
+You may specify custom content for the dice result spending tips by populating a Journal with the name specified in the settings with JSON representing the tips to provide.  Due to various constraints, this is now required for non-English support.  The Journal contents **should be on a single line** and should follow this format:
 ```json
 {
     "cool": {
