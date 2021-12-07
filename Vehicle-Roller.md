@@ -1,10 +1,10 @@
 Users rolling weapons on vehicles can have their dice pools built for them based on a selected actor.
 
-# Vanilla:
+# Vanilla
 
 ![](https://leetsaber.com/images/2021-12-07_13-02-36.gif)
 
-# With this module:
+# Module
 
 ![](https://leetsaber.com/images/2021-12-07_13-06-08.gif)
 
