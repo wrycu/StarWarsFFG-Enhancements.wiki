@@ -5,4 +5,4 @@ Used for a house rule by `@wrycu` wherein PCs can't recover more strain after an
 * This can be enabled via settings by enabling `enable strain combat reminder`
 * The default setting is `disabled`
 
-![](https://camo.githubusercontent.com/4e07476f098ff7bdd4bcf65b639155183eb9f36290fdcd12aa41e4274c276e82/68747470733a2f2f692e696d6775722e636f6d2f694667616e516e2e706e67)
+![](https://i.imgur.com/iFganQn.png)
