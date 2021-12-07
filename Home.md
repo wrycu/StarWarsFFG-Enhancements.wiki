@@ -121,10 +121,3 @@ You may specify custom content for the dice result spending tips by populating a
     "astrogation": {}
 }
 ```
-
-# Add status to tokens with the `Adversary` token
-Some GMs find it difficult to track which actors have `Adversary`.  This feature automatically sets a token status if the `Adversary` talent is present.
-
-This feature can be turned off via the settings.
-
-![](https://i.imgur.com/CLI7Ap7.png)
