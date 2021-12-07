@@ -128,10 +128,3 @@ Some GMs find it difficult to track which actors have `Adversary`.  This feature
 This feature can be turned off via the settings.
 
 ![](https://i.imgur.com/CLI7Ap7.png)
-
-# Strain combat reminder
-Sends to the chat the strain PCs had when they entered combat. Used for a house rule by @wrycu wherein PCs can't recover more strain than they began a combat with.
-
-This feature can be turned off via the settings and defaults to off.
-
-![](https://i.imgur.com/iFganQn.png)
