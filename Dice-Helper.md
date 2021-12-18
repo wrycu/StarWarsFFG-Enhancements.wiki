@@ -1,4 +1,4 @@
-New players may not be sure how to spend things such as advantage or threat. This feature provides a button which provides spending tips based on the results of the roll.
+New players may not be sure how to spend things such as advantage or threat. This feature provides a button which provides spending tips based on the results of the roll. This can be clicked by players or by the GM, though it requires a GM to be logged in.
 
 * This can be disabled via settings by disabling `Dice Helper`
 * The default setting is `enabled`
