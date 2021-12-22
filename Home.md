@@ -63,3 +63,23 @@ This feature can be turned off via the settings.
 This feature replaces the Macro written by @wrycu in the wiki with module-level support.  Whenever a token is added to combat, they are automatically renamed to `PC` or `NPC` (which is determined by the token Disposition being friendly or hostile).
 
 This feature can be turned off via the settings.
+
+# Hyperspace Transition
+Spice up your scene transitions with a hyperspace jump.
+
+First, this feature uses the "Hyperspace (Enter)" and "Hyperspace (Exit)" scenes in the `eFFG.SceneIdeas` compendium. Import those two scenes into your world.
+
+Next, launch the Hyperspace Transition launcher:
+
+1. Select the FFG Starwars Enhancements scene control ![FFG Starwars Enhancements scene control button](https://i.imgur.com/xX0cESl.png)
+1. Select the Hyperspace Transition launcher
+1. Choose the jump type
+   * Enter Hyperspace - Transition to the "Enter Hyperspace Scene", then the selected "Target Scene"
+   * Exit Hyperspace - Transition to the "Exit Hyperspace Scene", then the selected "Target Scene"
+   * Quick Jump - Transition to the "Enter Hyperspace Scene", then "Exit Hyperspace Scene", before transitioning to "Target Scene"
+1. (Optional) Select a different "Enter Hyperspace Scene" or "Exit Hyperspace Scene" (see not below about custom scenes)
+1. Click "Transition" to execute the jump
+
+You can use customized hyperspace enter/exit scenes. The scene must have a video "background image". The launcher defaults to the scenes named "Hyperspace (Enter)"/"Hyperspace (Exit)"
+
+Also check out the "Ship (Hyperspace)", "Ship (Space)", and "Space Combat" scenes from `eFFG.SceneIdeas` as templates for scenes you may want to transition to. Specifically, "Ship (Hyperspace)" uses [parallaxia](https://foundryvtt.com/packages/parallaxia/) to give a top down view of your player's ship as it moves through hyperspace.
