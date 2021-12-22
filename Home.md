@@ -65,6 +65,7 @@ This feature replaces the Macro written by @wrycu in the wiki with module-level 
 This feature can be turned off via the settings.
 
 # Hyperspace Transition
+
 Spice up your scene transitions with a hyperspace jump.
 
 First, this feature uses the "Hyperspace (Enter)" and "Hyperspace (Exit)" scenes in the `eFFG.SceneIdeas` compendium. Import those two scenes into your world.
@@ -83,3 +84,5 @@ Next, launch the Hyperspace Transition launcher:
 You can use customized hyperspace enter/exit scenes. The scene must have a video "background image". The launcher defaults to the scenes named "Hyperspace (Enter)"/"Hyperspace (Exit)"
 
 Also check out the "Ship (Hyperspace)", "Ship (Space)", and "Space Combat" scenes from `eFFG.SceneIdeas` as templates for scenes you may want to transition to. Specifically, "Ship (Hyperspace)" uses [parallaxia](https://foundryvtt.com/packages/parallaxia/) to give a top down view of your player's ship as it moves through hyperspace.
+
+Credit to General UwUtapau in the FoundryVTT discord for [building the foundations](https://drive.google.com/drive/folders/1hH0NHC82FJcXMk4TgPmFpfRh5rlaC0QK) of this feature.
