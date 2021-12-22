@@ -81,6 +81,8 @@ Next, launch the Hyperspace Transition launcher:
 1. (Optional) Select a different "Enter Hyperspace Scene" or "Exit Hyperspace Scene" (see not below about custom scenes)
 1. Click "Transition" to execute the jump
 
+https://user-images.githubusercontent.com/96167/147160446-df0b2755-43ad-4d93-a77d-10702c26524a.mp4
+
 You can use customized hyperspace enter/exit scenes. The scene must have a video "background image". The launcher defaults to the scenes named "Hyperspace (Enter)"/"Hyperspace (Exit)"
 
 Also check out the "Ship (Hyperspace)", "Ship (Space)", and "Space Combat" scenes from `eFFG.SceneIdeas` as templates for scenes you may want to transition to. Specifically, "Ship (Hyperspace)" uses [parallaxia](https://foundryvtt.com/packages/parallaxia/) to give a top down view of your player's ship as it moves through hyperspace.
