@@ -72,7 +72,7 @@ First, this feature uses the "Hyperspace (Enter)" and "Hyperspace (Exit)" scenes
 
 Next, launch the Hyperspace Transition launcher:
 
-1. Select the FFG Starwars Enhancements scene control ![FFG Starwars Enhancements scene control button](https://i.imgur.com/xX0cESl.png)
+1. Select the FFG Starwars Enhancements scene control
 1. Select the Hyperspace Transition launcher
 1. Choose the jump type
    * Enter Hyperspace - Transition to the "Enter Hyperspace Scene", then the selected "Target Scene"
