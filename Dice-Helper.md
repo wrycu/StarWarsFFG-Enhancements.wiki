@@ -3,6 +3,7 @@ New players may not be sure how to spend things such as advantage or threat. Thi
 * This can be disabled via settings by disabling `Dice Helper`
 * The default setting is `enabled`
 * You can extend this to include non-combat skills by expanding the JSON as described in `defining custom contents`
+* Note that if you change the name of the journal to read in the settings, the specific page to read still needs to be named `dice_helper`
 
 # Example
 ![](https://i.imgur.com/etanCne.png)
