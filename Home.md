@@ -54,11 +54,6 @@ Bounty:
 
 ![](https://i.imgur.com/0xgHE9I.png)
 
-# Automatic attack animations
-Automatic animations and sounds can be played when an attack roll is detected. This requires the attacker have their own token selected and their target targeted (players can double right click to target).  The sounds and animations are configurable per skill via the settings, and a warning is flashed if the conditions are not met.
-
-This feature can be turned off via the settings.
-
 # Automatic combat re-namer
 This feature replaces the Macro written by @wrycu in the wiki with module-level support.  Whenever a token is added to combat, they are automatically renamed to `PC` or `NPC` (which is determined by the token Disposition being friendly or hostile).
 
